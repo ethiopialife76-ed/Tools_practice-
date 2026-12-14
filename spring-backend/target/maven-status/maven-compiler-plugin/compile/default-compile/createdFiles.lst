@@ -1,0 +1,6 @@
+com\agrilink\ApiController.class
+com\agrilink\RecordStore.class
+com\agrilink\RecordStore$1.class
+com\agrilink\WebConfig.class
+com\agrilink\HomeController.class
+com\agrilink\AgriLinkApplication.class
