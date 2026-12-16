@@ -422,7 +422,9 @@ public class ApiController {
     private List<Map<String,Object>> filteredListings(List<Map<String,Object>> rows, HttpServletRequest request, boolean product) {
         String q = str(request.getParameter("q")).trim().toLowerCase(Locale.ROOT), location = str(request.getParameter("location")).trim().toLowerCase(Locale.ROOT);
         String category = request.getParameter("categoryId"), maximum = request.getParameter("maxPrice");
+        String condition = str(request.getParameter("condition")).trim().toUpperCase(Locale.ROOT);
         return rows.stream().filter(row -> !"REMOVED".equals(row.get("status")) && (!product || decimal(row.get("quantity")) > 0))
+                .filter(row -> product || condition.isBlank() || str(row.get("condition")).equalsIgnoreCase(condition))
                 .filter(row -> q.isBlank() || List.of("name", "description", "category", "location", product ? "farmerName" : "ownerName").stream().map(key -> str(row.get(key)).toLowerCase(Locale.ROOT)).anyMatch(value -> value.contains(q)))
                 .filter(row -> category == null || category.isBlank() || num(row.get("categoryId")) == parseLong(category))
                 .filter(row -> location.isBlank() || str(row.get("location")).toLowerCase(Locale.ROOT).contains(location))

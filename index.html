@@ -42,7 +42,23 @@
 
     <section class="equipment-section" id="equipment"><div class="wrap section">
       <div class="section-heading"><div><span class="eyebrow light">TOOLS FOR EVERY SEASON</span><h2>Work smarter.<br><em>Grow further.</em></h2><p>Find dependable agricultural equipment from local providers. Rent what you need, when you need it.</p></div><a class="btn btn-lime" href="#equipmentGrid">Browse equipment <span>&#8599;</span></a></div>
-      <div class="filter-row equipment-filter-row"><select id="equipmentCategoryFilter" class="filter-input"><option value="">All equipment types</option></select><input class="filter-input" id="equipmentLocationFilter" placeholder="Town / region"><input class="filter-input price-filter" id="equipmentMaxPrice" type="number" min="0" placeholder="Max ETB"><button class="btn btn-outline" id="applyEquipmentFilters">Apply filters</button></div><div class="equipment-grid" id="equipmentGrid"><div class="loading-card dark">Loading available equipment&#8230;</div></div>
+      <div class="filter-row equipment-filter-row">
+        <input class="filter-input" id="equipmentSearchInput" type="search" placeholder="Search equipment..." aria-label="Search equipment">
+        <select id="equipmentCategoryFilter" class="filter-input" aria-label="Equipment category">
+          <option value="">All equipment types</option>
+        </select>
+        <select id="equipmentConditionFilter" class="filter-input" aria-label="Equipment condition">
+          <option value="">All conditions</option>
+          <option value="GOOD">Good</option>
+          <option value="EXCELLENT">Excellent</option>
+          <option value="FAIR">Fair</option>
+        </select>
+        <input class="filter-input" id="equipmentLocationFilter" placeholder="Town / region" aria-label="Equipment location">
+        <input class="filter-input price-filter" id="equipmentMaxPrice" type="number" min="0" placeholder="Max ETB" aria-label="Maximum rental price">
+        <button class="btn btn-outline" id="searchEquipmentButton" type="button">Search</button>
+        <button class="btn btn-outline" id="applyEquipmentFilters" type="button">Apply filters</button>
+        <button class="btn btn-outline" id="clearEquipmentFilters" type="button">Clear filters</button>
+      </div><div class="equipment-grid" id="equipmentGrid"><div class="loading-card dark">Loading available equipment&#8230;</div></div>
     </div></section>
 
     <section class="benefits wrap" id="how"><div class="section-heading"><div><span class="eyebrow">A BETTER WAY TO CONNECT</span><h2>Built around the way<br>agriculture works.</h2></div><p class="heading-aside">Whether you're growing, buying or renting, AgriLink brings the right people and resources closer.</p></div>
@@ -68,5 +84,6 @@
   <div class="toast" id="toast" role="status"></div>
   <script src="js/communications.js?v=20261130-3"></script>
   <script src="js/app.js?v=20261130-3"></script>
+  <script src="js/equipment-filters.js?v=1"></script>
 </body></html>
 

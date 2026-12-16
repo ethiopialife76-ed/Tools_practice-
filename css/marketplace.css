@@ -351,3 +351,31 @@
   background: var(--lime);
 }
 
+
+/* EAMFSMS-60 equipment filter interface */
+.equipment-filter-row {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+.equipment-filter-row .filter-input {
+  flex: 1 1 150px;
+  max-width: none;
+  min-width: 0;
+}
+
+.equipment-filter-row #equipmentSearchInput {
+  flex-basis: 220px;
+}
+
+.equipment-filter-row .btn {
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .equipment-filter-row .filter-input,
+  .equipment-filter-row .btn {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+}
