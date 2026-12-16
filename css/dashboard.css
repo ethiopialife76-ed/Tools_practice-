@@ -363,3 +363,26 @@
   z-index: 62;
 }
 
+
+
+/* Modal close button visibility fix */
+.modal-close {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: absolute !important;
+  top: 13px !important;
+  right: 17px !important;
+  z-index: 20 !important;
+  width: 32px !important;
+  height: 32px !important;
+  color: #4c5b4e !important;
+  background: #f1f4ed !important;
+  border: 0 !important;
+  border-radius: 50% !important;
+  font-size: 20px !important;
+  line-height: 1 !important;
+  cursor: pointer !important;
+}

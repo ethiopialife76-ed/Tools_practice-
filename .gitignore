@@ -155,3 +155,14 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# AgriLink / Java build and runtime files
+**/target/
+**/data/
+*.mv.db
+*.trace.db
+*.bak
+*.log
+.env
+.env.*
+!.env.example
